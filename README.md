@@ -6,16 +6,16 @@ Nahirobies is a company based in Panama that specializes in import and export.
 The management has asked you to design and built is corporate website. 
 
 ## Tasks
--  [Meet with Public Relations Department](#pr_meeting)
--  Present an initial design with milestones
--  Refine design based on client feedbacks
--  Client sign-off on project
+-  [Meet with Public Relations Department](#meeting)
+-  [Present an initial design with milestones](#initial_design)
+-  [Refine design based on client feedbacks](#refine)
+-  [Client sign-off on project](#sign_off)
 
 
-### <a id='pr_meeting></a>Meet with PR
+### <a id='meeting></a>Meet with PR.    
+Fix meeting with Company Marketing department
+
+### <a id='refine></a>Present to Client.    
 
 
-### <a id='pr_meeting></a>Meet with PR
-
-
-### <a id='pr_meeting></a>Meet with PR
+### <a id='sign_off></a>Client sign-off.      
