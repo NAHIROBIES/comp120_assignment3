@@ -12,10 +12,10 @@ The management has asked you to design and built is corporate website.
 -  [Client sign-off on project](#sign_off)
 
 
-### <a id='meeting></a>Meet with PR.    
+### <a id='meeting'></a>Meet with PR.    
 Fix meeting with Company Marketing department
 
-### <a id='refine></a>Present to Client.    
+### <a id='refine'></a>Present to Client.    
 
 
-### <a id='sign_off></a>Client sign-off.      
+### <a id='sign_off'></a>Client sign-off.      
