@@ -21,4 +21,9 @@ Fix meeting with Company Marketing department
 ### <a id='refine'></a>Refine tasks.    
 
 
-### <a id='sign_off'></a>Client sign-off.      
+### <a id='sign_off'></a>Client sign-off.
+Instructions: clone this repo and open README.md to view the project.
+## Usage Instructions
+To view this project, clone the repository and open README.md.
+This project tracks the design and development of the Nahirobies.com
+corporate website through GitHub issues and milestones.      
